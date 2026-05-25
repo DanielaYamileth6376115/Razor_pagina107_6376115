@@ -1,0 +1,42 @@
+﻿@page
+@model Razor_Pag107.Pages.EmpleadosContablesModel
+@{
+    ViewData["Title"] = "Listado de Empleados Contables";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Listado de Empleados Contables</h1>
+
+<p>
+    <a asp-page="/CrearEmpleadosContables" class="btn btn-primary">Crear Nuevo Empleado Contable</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Email</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+            <th>Departamento</th>
+            <th>Registros Creados</th>
+            <th>Facturas Creadas</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var empleado in Model.ListaEmpleadosContables)
+        {
+            <tr>
+                <td>@empleado.Nombre</td>
+                <td>@empleado.Edad</td>
+                <td>@empleado.Email</td>
+                <td>@empleado.Direccion</td>
+                <td>@empleado.Telefono</td>
+                <td>@empleado.Departamento</td>
+                <td>@empleado.RegistrosCreados</td>
+                <td>@empleado.FacturasCreadas</td>
+            </tr>
+        }
+    </tbody>
+</table>

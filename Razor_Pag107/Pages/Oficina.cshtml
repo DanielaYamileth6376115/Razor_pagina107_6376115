@@ -1,0 +1,32 @@
+﻿@page
+@model Razor_Pag107.Pages.OficinaModel
+@{
+    ViewData["Title"] = "Listado de Oficinas";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Listado de Oficinas</h1>
+
+<p>
+    <a asp-page="/CrearOficina" class="btn btn-primary">Crear Nueva Oficina</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Ubicación</th>
+            <th>Máx. Empleados</th>
+            <th>¿Atiende Clientes?</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var oficina in Model.ListaOficinas)
+        {
+            <tr>
+                <td>@oficina.ubicacion</td>
+                <td>@oficina.cantidadMaximaEmpleados</td>
+                <td>@(oficina.atendeClientes ? "Sí" : "No")</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Sistema de Gestión Razor</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" type="text/css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/startbootstrap-sb-admin-2/4.1.4/css/sb-admin-2.min.css" rel="stylesheet">
+</head>
+<body id="page-top">
+
+    <div id="wrapper">
+
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+            
+            <a class="sidebar-brand d-flex align-items-center justify-content-center" href="/">
+                <div class="sidebar-brand-icon rotate-n-15"></div>
+                <div class="sidebar-brand-text mx-3">Dashboard</div>
+            </a>
+
+            <hr class="sidebar-divider my-0">
+
+            <li class="nav-item active">
+                <a class="nav-link" asp-page="/Index">
+                    <span>Gestion - Razor</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/Oficina">
+                    <i class="fas fa-fw fa-table"></i>
+                    <span>Oficinas</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/CrearOficina">
+                    <i class="fas fa-fw fa-plus-circle"></i>
+                    <span>Crear Oficina</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/Empleados/Index">
+                    <i class="fas fa-fw fa-chart-area"></i>
+                    <span>Empleados</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/EmpleadosContables">
+                    <i class="fas fa-fw fa-calculator"></i>
+                    <span>Empleados Contables</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/CrearEmpleadosContables">
+                    <i class="fas fa-fw fa-plus-circle"></i>
+                    <span>Crear Emp. Contable</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/EmpleadosDeveloper">
+                    <i class="fas fa-fw fa-code"></i>
+                    <span>Empleados Developer</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/CrearEmpleadosDeveloper">
+                    <i class="fas fa-fw fa-plus-circle"></i>
+                    <span>Crear Developer</span>
+                </a>
+            </li>
+            
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/Shared/Cliente">
+                    <i class="fas fa-fw fa-users"></i>
+                    <span>Cliente</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" asp-page="/CrearCliente">
+                    <i class="fas fa-fw fa-plus-circle"></i>
+                    <span>Crear Cliente</span>
+                </a>
+            </li>
+
+        </ul>
+
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <div id="content" style="padding: 40px;">
+                @RenderBody()
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/startbootstrap-sb-admin-2/4.1.4/js/sb-admin-2.min.js"></script></body>
+</html>

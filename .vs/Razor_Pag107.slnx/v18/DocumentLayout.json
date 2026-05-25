@@ -1,0 +1,569 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleados\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleados\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleados\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleados\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearempleadoscontables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearempleadoscontables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearempleadosdeveloper.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearempleadosdeveloper.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearempleadosdeveloper.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearempleadosdeveloper.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleadosdeveloper.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleadosdeveloper.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleadosdeveloper.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleadosdeveloper.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleadoscontables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleadoscontables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleadoscontables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleadoscontables.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearempleadoscontables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearempleadoscontables.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearoficina.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearoficina.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\data\\razor_pag107context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\data\\razor_pag107context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleados\\crearempleados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleados\\crearempleados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\empleados\\crearempleados.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\empleados\\crearempleados.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\models\\empleadodeveloper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\models\\empleadodeveloper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\models\\empleadoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\models\\empleadoscontables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\oficina.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\oficina.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\oficina.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\oficina.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\shared\\cliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\shared\\cliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\shared\\cliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\shared\\cliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearcliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearcliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\crearoficina.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\crearoficina.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\models\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\models\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficins.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Razor_Pag107\\Pages\\CrearOficins.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\index1.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\index1.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\pages\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\pages\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\migrations\\20260525045538_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\migrations\\20260525045538_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 5\\razor_pag107\\razor_pag107\\migrations\\20260525153403_nuevosmodelos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD9C439A-D8D7-854C-18AE-12A88BB59C01}|Razor_Pag107\\Razor_Pag107.csproj|solutionrelative:razor_pag107\\migrations\\20260525153403_nuevosmodelos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Empleados\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\Index.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Empleados\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:14:36.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\Index.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Empleados\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\Index.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Empleados\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T17:14:03.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrearEmpleadosDeveloper.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T16:37:20.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CrearEmpleadosDeveloper.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearEmpleadosDeveloper.cshtml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwCgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:37:20.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CrearEmpleadosContables.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAEAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T16:35:07.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwGkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T04:40:16.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmpleadosDeveloper.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:55:16.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmpleadosDeveloper.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\EmpleadosDeveloper.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T16:30:33.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmpleadosContables.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosContables.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\EmpleadosContables.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosContables.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\EmpleadosContables.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:49:51.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmpleadosContables.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosContables.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\EmpleadosContables.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\EmpleadosContables.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\EmpleadosContables.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T16:29:47.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CrearEmpleadosContables.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearEmpleadosContables.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:35:08.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CrearOficina.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficina.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearOficina.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficina.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearOficina.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T05:07:26.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Razor_Pag107Context.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Data\\Razor_Pag107Context.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Data\\Razor_Pag107Context.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Data\\Razor_Pag107Context.cs",
+              "RelativeToolTip": "Razor_Pag107\\Data\\Razor_Pag107Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:54:29.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CrearEmpleados.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T04:54:30.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CrearEmpleados.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Empleados\\CrearEmpleados.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:54:31.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmpleadoDeveloper.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\EmpleadoDeveloper.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Models\\EmpleadoDeveloper.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\EmpleadoDeveloper.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Models\\EmpleadoDeveloper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:26:20.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmpleadosContables.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\EmpleadosContables.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Models\\EmpleadosContables.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\EmpleadosContables.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Models\\EmpleadosContables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:16:38.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Oficina.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Oficina.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Oficina.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Oficina.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Oficina.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T15:17:50.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Oficina.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Oficina.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Oficina.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Oficina.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Oficina.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T15:17:59.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Empleado.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Models\\Empleado.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Empleado.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Models\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:51:37.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CrearCliente.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearCliente.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearCliente.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearCliente.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearCliente.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowCwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T05:05:30.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cliente.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\Cliente.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Shared\\Cliente.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\Cliente.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Shared\\Cliente.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:14:51.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cliente.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\Cliente.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Shared\\Cliente.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Shared\\Cliente.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Shared\\Cliente.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T05:14:16.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CrearCliente.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearCliente.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearCliente.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearCliente.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearCliente.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:05:30.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CrearOficina.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficina.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearOficina.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficina.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearOficina.cshtml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:07:26.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260525153403_NuevosModelos.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Migrations\\20260525153403_NuevosModelos.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Migrations\\20260525153403_NuevosModelos.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Migrations\\20260525153403_NuevosModelos.cs",
+              "RelativeToolTip": "Razor_Pag107\\Migrations\\20260525153403_NuevosModelos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T15:34:03.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Oficina.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Oficina.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Models\\Oficina.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Oficina.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Models\\Oficina.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:58:40.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Models\\Cliente.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:58:56.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CrearOficins.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficins.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\CrearOficins.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\CrearOficins.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\CrearOficins.cshtml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T05:06:25.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T04:48:19.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index1.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index1.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Index1.cshtml.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index1.cshtml.cs",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Index1.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:57:20.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index1.cshtml",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Pages\\Index1.cshtml",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Pages\\Index1.cshtml",
+              "RelativeToolTip": "Razor_Pag107\\Pages\\Index1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T04:56:56.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260525045538_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Migrations\\20260525045538_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Migrations\\20260525045538_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Migrations\\20260525045538_InitialCreate.cs",
+              "RelativeToolTip": "Razor_Pag107\\Migrations\\20260525045538_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:55:39.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Program.cs",
+              "RelativeDocumentMoniker": "Razor_Pag107\\Program.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 5\\Razor_Pag107\\Razor_Pag107\\Program.cs",
+              "RelativeToolTip": "Razor_Pag107\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T04:54:30.485Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

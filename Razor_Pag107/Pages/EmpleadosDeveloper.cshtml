@@ -1,0 +1,42 @@
+﻿@page
+@model Razor_Pag107.Pages.EmpleadosDeveloperModel
+@{
+    ViewData["Title"] = "Listado de Empleados Developers";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Listado de Empleados Developers</h1>
+
+<p>
+    <a asp-page="/CrearEmpleadosDeveloper" class="btn btn-primary">Crear Nuevo Desarrollador</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Edad</th>
+            <th>Email</th>
+            <th>Dirección</th>
+            <th>Teléfono</th>
+            <th>Departamento</th>
+            <th>Bugs Reparados</th>
+            <th>Aplicaciones Creadas</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var developer in Model.ListaDevelopers)
+        {
+            <tr>
+                <td>@developer.Nombre</td>
+                <td>@developer.Edad</td>
+                <td>@developer.Email</td>
+                <td>@developer.Direccion</td>
+                <td>@developer.Telefono</td>
+                <td>@developer.Departamento</td>
+                <td>@developer.BugsReparados</td>
+                <td>@developer.AplicacionesCreadas</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,34 @@
+﻿@page
+@model Razor_Pag107.Pages.Shared.ClienteModel
+@{
+    ViewData["Title"] = "Listado de Clientes";
+    Layout = "~/Pages/Shared/_Layout.cshtml";
+}
+
+<h1>Listado de Clientes</h1>
+
+<p>
+    <a asp-page="/CrearCliente" class="btn btn-primary">Crear Nuevo Cliente</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Email</th>
+            <th>Cantidad de Compras</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var cliente in Model.ListaClientes)
+        {
+            <tr>
+                <td>@cliente.nombre</td>
+                <td>@cliente.telefono</td>
+                <td>@cliente.email</td>
+                <td>@cliente.cantidadCompras</td>
+            </tr>
+        }
+    </tbody>
+</table>
